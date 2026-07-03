@@ -1,0 +1,95 @@
+/* assets/style.css
+   Injected into the Streamlit app via st.markdown(..., unsafe_allow_html=True)
+   Theme: White Star Line ship manifest — deep navy, brass, ivory ledger paper */
+
+:root {
+  --navy-deep: #0B1F2E;
+  --navy-mid: #123B4E;
+  --ivory: #F3ECDA;
+  --brass: #C69A3E;
+  --brass-bright: #E4B94F;
+  --rust: #8C2F1E;
+  --good: #2C5C42;
+}
+
+/* Main app background */
+.stApp {
+  background: linear-gradient(180deg, #0B1F2E 0%, #0F2C3D 100%);
+  color: var(--ivory);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+  background: var(--navy-deep);
+  border-right: 1px solid rgba(198,154,62,0.25);
+}
+section[data-testid="stSidebar"] * {
+  color: var(--ivory) !important;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: var(--brass-bright) !important;
+  font-family: 'Georgia', 'Playfair Display', serif;
+}
+
+/* Body text on dark background */
+p, span, label, div {
+  color: var(--ivory);
+}
+
+/* Cards / containers */
+.manifest-card {
+  background: rgba(243, 236, 218, 0.05);
+  border: 1px solid rgba(198,154,62,0.35);
+  border-radius: 6px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1rem;
+}
+
+/* Verdict banner after prediction */
+.verdict-banner {
+  border-radius: 6px;
+  padding: 1.2rem 1.4rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+.verdict-survived {
+  background: rgba(44, 92, 66, 0.25);
+  border: 1px solid var(--good);
+  color: #A9D8BC;
+}
+.verdict-lost {
+  background: rgba(140, 47, 30, 0.25);
+  border: 1px solid var(--rust);
+  color: #E8A99A;
+}
+
+/* Buttons */
+.stButton > button {
+  background: var(--navy-deep);
+  color: var(--brass-bright);
+  border: 1px solid var(--brass);
+  border-radius: 4px;
+  font-weight: 600;
+}
+.stButton > button:hover {
+  background: var(--navy-mid);
+  border-color: var(--brass-bright);
+}
+
+/* Metrics */
+div[data-testid="stMetric"] {
+  background: rgba(198,154,62,0.08);
+  border: 1px solid rgba(198,154,62,0.25);
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+}
+
+/* File uploader */
+section[data-testid="stFileUploaderDropzone"] {
+  background: rgba(243,236,218,0.04);
+  border: 1px dashed var(--brass);
+}
